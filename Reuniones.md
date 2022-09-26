@@ -8,3 +8,10 @@
 - Creación de branches.
 
 2 (25/9/2022):
+- Nombre del equipo de trabajo y dominio: "EnterSpace".
+- Compra del dominio "EnterSpace.com.ar".
+- Leer "https://asana.com/es/resources/software-requirement-document-template" y "https://asana.com/es/resources/user-stories" para el 26/9.
+- Scrum master divide grupos de trabajo 26/9.
+- Resolver tareas: US (para el miércoles 28/9).
+- LLenar formulario IEEE830 (para el viernes 30/9).
+- Templates para EnterArte: subir hasta el sábado 1/10. Ver todas las opciones para elegir en la próxima reunión (2/10).

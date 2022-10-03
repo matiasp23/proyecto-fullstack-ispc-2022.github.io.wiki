@@ -20,3 +20,4 @@
 - Revisión de tareas grupales, Historias de usuarios y formulario IEEE830 (cierre)
 - 03/10/2022 se entrega el formulario
 - Selección provisoria de responsabilidades (desarrollo web)
+- se designo la nueva strip master @Georgi

@@ -15,3 +15,8 @@
 - Resolver tareas: US (para el miércoles 28/9).
 - LLenar formulario IEEE830 (para el viernes 30/9).
 - Templates para EnterArte: subir hasta el sábado 1/10. Ver todas las opciones para elegir en la próxima reunión (2/10).
+
+3 (02/10/2022):
+- Revisión de tareas grupales, Historias de usuarios y formulario IEEE830 (cierre)
+- 03/10/2022 se entrega el formulario
+- Selección provisoria de responsabilidades (desarrollo web)

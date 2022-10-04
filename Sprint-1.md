@@ -1,6 +1,6 @@
 Tareas para el sprint 1:
  
-(https://docs.google.com/spreadsheets/d/1cnne3iPZC6-nTrWytpNDpp7e4NTTwZiIt6vmS_5Aa_E/edit#gid=0)
+**división de las tareas: https://docs.google.com/spreadsheets/d/1cnne3iPZC6-nTrWytpNDpp7e4NTTwZiIt6vmS_5Aa_E/edit#gid=0**
 
 Debemos realizar el "esqueleto" de la página de inicio de EnterArte. 
 Cada equipo se encargará del HTML de su parte correspondiente. Todavía no le daremos funcionalidad por lo que pondremos imágenes fijas ficticias para representar cómo se verá.

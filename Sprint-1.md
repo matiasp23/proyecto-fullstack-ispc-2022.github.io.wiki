@@ -1,23 +1,23 @@
 Tareas para el sprint 1:
  
-**división de las tareas: 
+**división de las tareas:** 
 
-PÁGINA PRINCIPAL
+**PÁGINA PRINCIPAL**
 
-Header: Karen y Tay
+**Header:** Karen y Tay
 
-< section 1 >
-Div Publicidades: Ger y David
-Div Carrusel: Fran y Geor
-Div Agenda: Daro y Mati
+**< section 1 >**
+_Div Publicidades: _ Ger y David
+_Div Carrusel:_ Fran y Geor
+_Div Agenda:_ Daro y Mati
 
 < /section >
 
-< section 2 >
-divs de eventos: Karen y Tay 
+**< section 2 >**
+_divs de eventos:_ Karen y Tay 
 < /section  >
 
-Footer: Orne y Cami**
+**Footer:** Orne y Cami
 
 https://docs.google.com/spreadsheets/d/1cnne3iPZC6-nTrWytpNDpp7e4NTTwZiIt6vmS_5Aa_E/edit#gid=0
 

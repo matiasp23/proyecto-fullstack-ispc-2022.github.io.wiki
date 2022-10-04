@@ -7,14 +7,18 @@ Tareas para el sprint 1:
 **Header:** Karen y Tay
 
 **< section 1 >**
-_Div Publicidades: _ Ger y David
+
+_Div Publicidades:_ Ger y David
+
 _Div Carrusel:_ Fran y Geor
+
 _Div Agenda:_ Daro y Mati
 
 < /section >
 
 **< section 2 >**
 _divs de eventos:_ Karen y Tay 
+
 < /section  >
 
 **Footer:** Orne y Cami

@@ -2,7 +2,7 @@ Tareas para el sprint 1:
  
 **división de las tareas PARA EL VIERNES 7/10:** 
 
-**PÁGINA PRINCIPAL**
+HTML DE LA PÁGINA PRINCIPAL
 
 **Header:** Karen y Tay
 

@@ -1,6 +1,6 @@
 Tareas para el sprint 1:
  
-**división de las tareas:** 
+**división de las tareas PARA EL VIERNES 7/10:** 
 
 **PÁGINA PRINCIPAL**
 

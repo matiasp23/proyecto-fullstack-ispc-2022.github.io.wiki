@@ -33,5 +33,8 @@ https://jamboard.google.com/d/1YC39nd7xyCUhU5EOtxetgmBK7YIfiV_6OnGQm9ElteY/viewe
 
 El jamboard dará una idea de la forma y contenido de las partes pero cada grupo puede hacer adaptaciones. Mismo si se necesitan crear divs, sections, articles (etc etc) quedará a criterio de cada pareja, lo importante es llegar al viernes con un modelo para luego trabajar con CSS.
 
+
+IMPORTANTE: Para dejar constancia del laburo que vamos realizando, la idea es que cada pareja busque dentro de las issues existentes si es que hay alguna que coincida con el trabajo que les tocó. De ser así se las podrán asignar. En el caso de que no exista ninguna issue que coincida con el trabajo cada equipo debe crearla. 
+
 Dudas que surjan entre reuniones: [Dudas entre reuniones](https://docs.google.com/document/d/17bXjPwrqEvpjUDFCRyjxEj4oeRQxC70iLF6BQZebPTA/edit)
 

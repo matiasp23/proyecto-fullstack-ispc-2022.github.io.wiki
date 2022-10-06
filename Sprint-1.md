@@ -36,5 +36,14 @@ El jamboard dará una idea de la forma y contenido de las partes pero cada grupo
 
 **IMPORTANTE:** Para dejar constancia del laburo que vamos realizando, la idea es que cada pareja busque dentro de las issues existentes si es que hay alguna que coincida con el trabajo que les tocó. De ser así se las podrán asignar. En el caso de que no exista ninguna issue que coincida con el trabajo cada equipo debe crearla. 
 
+Para quienes quieran y puedan: habría que ir eligiendo paletas de colores para que el viernes podamos empezar full con css. 
+https://paletadecolores.com.ar/ 
+
+También habría que elegir fuentes: http://fonts.google.com
+(Obvio pueden buscar donde quieran pero tiro links para simplificar)
+
+Acá pueden ver modelos de css aplicados a una misma página: http://www.csszengarden.com/
+Quizás sirva para inspiración
+
 Dudas que surjan entre reuniones: [Dudas entre reuniones](https://docs.google.com/document/d/17bXjPwrqEvpjUDFCRyjxEj4oeRQxC70iLF6BQZebPTA/edit)
 

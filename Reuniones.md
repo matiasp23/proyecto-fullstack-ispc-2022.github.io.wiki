@@ -21,3 +21,6 @@
 - 03/10/2022 se entrega el formulario
 - Selección provisoria de responsabilidades (desarrollo web)
 - se designó la nueva scrum master @Georgi
+
+4 (09/10/2022)
+DIAGRAMA ENTIDAD RELACIÓN 

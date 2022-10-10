@@ -33,6 +33,14 @@ https://jamboard.google.com/d/1YC39nd7xyCUhU5EOtxetgmBK7YIfiV_6OnGQm9ElteY/viewe
 
 El jamboard dará una idea de la forma y contenido de las partes pero cada grupo puede hacer adaptaciones. Mismo si se necesitan crear divs, sections, articles (etc etc) quedará a criterio de cada pareja, lo importante es llegar al viernes con un modelo para luego trabajar con CSS.
 
+**división de las tareas PARA EL JUEVES 13/10:** 
+- Hacer cuadrado el calendario y agregar barra de buscador: Fran y Mati
+- Hacer HTML y CSS de preguntas frecuentes y politica de privacidad (faq.html y term.html): Ger y Daro
+- Hacer HTML y CSS de Cookies: David
+- Hacer HTML y CSS de eventos.html: Georgi
+- Hacer HTML y CSS de "Publicar tu evento": Tay
+- Terminar footer y crear las redes sociales de la empresa "ENTERspace": Orne
+- Coordinar git-hub y seguir con cart.html: Karen
 
 **IMPORTANTE:** Para dejar constancia del laburo que vamos realizando, la idea es que cada pareja busque dentro de las issues existentes si es que hay alguna que coincida con el trabajo que les tocó. De ser así se las podrán asignar. En el caso de que no exista ninguna issue que coincida con el trabajo cada equipo debe crearla. 
 

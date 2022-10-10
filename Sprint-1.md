@@ -38,7 +38,7 @@ El jamboard dará una idea de la forma y contenido de las partes pero cada grupo
 - Hacer HTML y CSS de preguntas frecuentes y politica de privacidad (faq.html y term.html): Ger y Daro
 - Hacer HTML y CSS de Cookies: David
 - Hacer HTML y CSS de eventos.html: Georgi
-- Hacer HTML y CSS de "Publicar tu evento": Tay
+- Hacer HTML y CSS de "Publicar tu evento" y "mi cuenta": Tay
 - Terminar footer y crear las redes sociales de la empresa "ENTERspace": Orne
 - Coordinar git-hub y seguir con cart.html: Karen
 

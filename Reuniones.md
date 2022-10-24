@@ -30,3 +30,12 @@
 - División de tareas para el 17/10/2022.
 
 5 (17/10/2022)
+- Paleta de colores Wordpress "EnterSpace".
+- División de tareas para la semana.
+- Acordamos estilos para la página EnterArte.
+
+6 (23/10/2022)
+- Fuente de letra de la página.
+- Cómo armar el video de presentación del proyecto.
+- Organizamos días fijos de push y pull en github.
+- Coordinamos cambio de la vista del repositorio.

@@ -39,3 +39,15 @@
 - Cómo armar el video de presentación del proyecto.
 - Organizamos días fijos de push y pull en github.
 - Coordinamos cambio de la vista del repositorio.
+
+7 (30/10/2022)
+- Nueva modalidad de distribución de tareas.
+- Un miembro del equipo se encargara de normalizar el CSS.
+- Evaluamos que falta en cuanto a funcionalidad de la pagina.
+- Revisamos pagina de ENTERspace (wordpress).
+
+8 (6/11/2022)
+- Nuevos cambios en vista del repositorio.
+- Resolvimos dudas del CSS.
+- Detalles finales de la pagina de ENTERspace.
+- Detalles finales del Crud y funcionalidad.

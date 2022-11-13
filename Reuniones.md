@@ -51,3 +51,9 @@
 - Resolvimos dudas del CSS.
 - Detalles finales de la pagina de ENTERspace.
 - Detalles finales del Crud y funcionalidad.
+
+9 (11/11/2022)
+- Primer contacto con el tutor.
+- Revisión y puesta en común del proyecto.
+- Grabación del DEMO.
+

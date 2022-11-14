@@ -25,7 +25,7 @@
 4 (09/10/2022)
 - Puesta en común de lo trabajado: HTML y CSS
 - Revisión de borrador del DER
-- Contacto con el tutor
+- Consultas al tutor en el foro
 - Toma de decisiones a través de "[PlanITpoker](https://www.planitpoker.com/board/#/room/633de775d5bb455c9ce888e01938eff5)" 
 - División de tareas para el 17/10/2022.
 
